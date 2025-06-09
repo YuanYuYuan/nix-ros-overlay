@@ -21,6 +21,7 @@ self: super: with self.lib; {
     colcon-python-setup-py
     colcon-recursive-crawl
     colcon-ros
+    colcon-ros-cargo
     colcon-test-result
     colcon-zsh
   ];

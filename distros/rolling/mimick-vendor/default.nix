@@ -18,6 +18,8 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   nativeBuildInputs = [ ament-cmake ament-cmake-vendor-package ];
 
+  hardeningDisable = [ "fortify" ];
+  makeFlags = [ "ALLOW_WARNINGS=1" ];
   meta = {
     description = "Wrapper around mimick, it provides an ExternalProject build of mimick.";
     license = with lib.licenses; [ asl20 mit ];
